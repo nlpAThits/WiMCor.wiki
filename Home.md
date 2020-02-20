@@ -1,0 +1,2 @@
+Metonymy Wikipedia Corpus
+
